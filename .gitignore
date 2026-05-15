@@ -1,0 +1,15 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Office Temp Files
+~$*
+
+# Power BI
+*.pbix.pbi
+*.pbix.pbit
+
+# Common
+*.log
+*.tmp
+*.zip
